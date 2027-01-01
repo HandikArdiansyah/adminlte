@@ -1,0 +1,14 @@
+{
+    "name": "handikardiansyah/adminlte-member-portal",
+    "description": "Portal anggota berbasis PHP native dan AdminLTE 4",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-mysqli": "*",
+        "phpmailer/phpmailer": "^7.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
