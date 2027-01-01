@@ -1,0 +1,9 @@
+Options -Indexes
+
+# Berkas internal tidak boleh dibuka lewat web
+<FilesMatch "(^\.|^composer\.(json|lock)$|\.(sql|md|example|log|bak)$)">
+    Require all denied
+</FilesMatch>
+
+# Dependensi Composer tidak boleh dibuka lewat web
+RedirectMatch 403 /vendor/

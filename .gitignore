@@ -1,0 +1,26 @@
+# Rahasia dan konfigurasi lokal
+.env
+
+# Dependensi (jalankan: composer install)
+/vendor/
+
+# Data runtime (kunci OTP yang dibuat otomatis, dll.)
+storage/*
+!storage/.gitkeep
+!storage/.htaccess
+
+# Unggahan pengguna (default.jpg tetap dilacak)
+public/uploads/profile/*
+!public/uploads/profile/default.jpg
+!public/uploads/profile/.gitkeep
+
+# Log, cache, dan berkas editor/OS
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Cache Python
+__pycache__/
+*.pyc

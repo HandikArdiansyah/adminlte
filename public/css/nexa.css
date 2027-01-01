@@ -1,0 +1,116 @@
+/* Tema Nexa (terang). Gradasi hanya di halaman yang sudah memakainya (portal-forms.css, kartu anggota). */
+html[data-bs-theme=light]{
+  --nx-sidebar:#F3F3F4;--nx-lift:#E3E5E8;--nx-canvas:#FFFFFF;--nx-surface:#FBFBFB;--nx-primary:#5865F2;--nx-link:#006CE7;
+  --nx-text:#2E2E34;--nx-muted:#4E5058;--nx-online:#23A559;--nx-danger:#F23F43;--nx-line:#E3E5E8;
+  --bs-body-bg:#FFFFFF;--bs-body-bg-rgb:255,255,255;--bs-secondary-bg:#F3F3F4;--bs-secondary-bg-rgb:243,243,244;--bs-tertiary-bg:#FFFFFF;--bs-tertiary-bg-rgb:255,255,255;
+  --bs-body-color:#2E2E34;--bs-body-color-rgb:46,46,52;--bs-emphasis-color:#2E2E34;--bs-heading-color:#2E2E34;--bs-secondary-color:#4E5058;--bs-border-color:#E3E5E8;
+  --bs-primary:#5865F2;--bs-primary-rgb:88,101,242;--bs-success:#23A559;--bs-success-rgb:35,165,89;--bs-danger:#F23F43;--bs-danger-rgb:242,63,67;
+  --bs-link-color:#006CE7;--bs-link-color-rgb:0,108,231;--bs-link-hover-color:#5865F2;--bs-link-hover-color-rgb:88,101,242;
+  --bs-primary-bg-subtle:#E3E5E8;--bs-primary-text-emphasis:#5865F2;--bs-focus-ring-color:rgba(88,101,242,.3)}
+.app-main{background:var(--nx-canvas)}
+.app-header.bg-body,.app-footer{background:var(--nx-surface)!important}
+
+/* Permukaan */
+.card{--bs-card-bg:#FBFBFB}
+.pf-main{background:var(--nx-surface)}
+.form-control,.form-select,.input-group-text{background-color:var(--nx-surface);border-color:var(--nx-line)}
+.form-control:focus,.form-select:focus{background-color:var(--nx-surface);border-color:var(--nx-primary);box-shadow:0 0 0 .25rem var(--bs-focus-ring-color)}
+.form-check-input:checked{background-color:var(--nx-primary);border-color:var(--nx-primary)}
+.list-group{--bs-list-group-bg:transparent}
+.table{--bs-table-bg:transparent}
+.dropdown-menu{--bs-dropdown-bg:#FBFBFB;--bs-dropdown-link-hover-bg:#E3E5E8}
+.pagination{--bs-pagination-bg:#FBFBFB;--bs-pagination-hover-bg:#E3E5E8;--bs-pagination-active-bg:#5865F2;--bs-pagination-active-border-color:#5865F2;--bs-pagination-active-color:#fff}
+
+/* Tombol dan badge: teks gelap di atas coral/hijau agar terbaca */
+.btn-primary{--bs-btn-color:#fff;--bs-btn-bg:#5865F2;--bs-btn-border-color:#5865F2;--bs-btn-hover-color:#fff;--bs-btn-hover-bg:#4752C4;--bs-btn-hover-border-color:#4752C4;--bs-btn-active-color:#fff;--bs-btn-active-bg:#4752C4;--bs-btn-active-border-color:#4752C4;--bs-btn-disabled-color:#fff;--bs-btn-disabled-bg:#5865F2;--bs-btn-disabled-border-color:#5865F2}
+.btn-outline-primary{--bs-btn-color:#5865F2;--bs-btn-border-color:#5865F2;--bs-btn-hover-color:#fff;--bs-btn-hover-bg:#5865F2;--bs-btn-hover-border-color:#5865F2;--bs-btn-active-color:#fff;--bs-btn-active-bg:#5865F2}
+.text-bg-primary{color:#fff!important}
+.text-bg-success{color:#14161a!important}
+.progress-bar{background-color:var(--nx-primary)}
+
+/* Chat */
+.app-main .ch-log{background:var(--nx-canvas)}
+.app-main .ch-bubble{background:var(--nx-sidebar)}
+.app-main .mine .ch-bubble{background:var(--nx-lift)}
+
+/* Sidebar */
+.app-sidebar{background:var(--nx-sidebar);box-shadow:none}
+.app-sidebar .sidebar-brand{border-bottom:1px solid var(--nx-line)}
+.app-sidebar .brand-text{font-weight:700;font-size:1.35rem;color:var(--nx-text)}
+.sidebar-menu .nav-header{font-size:.78rem;font-weight:600;color:var(--nx-muted);padding:1rem .75rem .35rem;background:none}
+.sidebar-menu .nav-link{border-radius:.6rem;color:var(--nx-muted)!important;margin-bottom:.15rem}
+.sidebar-menu .nav-link:hover{background:var(--nx-lift)!important;color:var(--nx-text)!important}
+.sidebar-menu .nav-link.active{background:var(--nx-lift)!important;color:var(--nx-text)!important;font-weight:700}
+
+/* Navbar dan footer */
+.sidebar-menu .badge{background:var(--nx-primary)!important;color:#fff!important}
+.sidebar-menu .nav-link.active .nav-icon{color:var(--nx-primary)}
+.app-header{border-bottom:1px solid var(--nx-line)}
+.app-header .nav-link{border-radius:.6rem}
+.app-header .nx-bell{position:relative}
+.app-header .nx-bell .badge{position:absolute;top:0;right:-.1rem;font-size:.65rem;border-radius:1rem}
+.user-menu .dropdown-menu{border:1px solid var(--nx-line);border-radius:1rem;overflow:hidden;box-shadow:0 .75rem 2rem rgba(46,46,52,.15)}
+.user-menu .user-header{background:var(--nx-sidebar);color:var(--nx-text)}
+.user-menu .user-footer .btn{width:100%;border-radius:.6rem;background:var(--nx-primary);color:#fff}
+.app-footer{border-top:1px solid var(--nx-line);color:var(--bs-secondary-color);font-size:.875rem}
+
+/* Komponen umum di semua halaman aplikasi (:where agar kartu khusus tetap menang) */
+:where(.app-main) .card{border:1px solid var(--nx-line);border-radius:1rem;box-shadow:0 .5rem 1.25rem rgba(46,46,52,.06);--bs-card-inner-border-radius:calc(1rem - 1px)}
+:where(.app-main) .card-header{background:transparent;border-bottom:1px solid var(--nx-line);font-weight:700;padding:.9rem 1.25rem}
+:where(.app-main) .card-header:is(h5){font-size:1rem}
+:where(.app-main) .card-body{padding:1.25rem}
+:where(.app-main) .card-footer{background:transparent;border-top:1px solid var(--nx-line)}
+:where(.app-main) .list-group-item{padding:.85rem 1.25rem;border-color:var(--nx-line)}
+.app-main .btn{border-radius:.6rem}
+.app-main .input-group .btn{border-radius:0 .6rem .6rem 0}
+.app-main .form-control,.app-main .form-select{border-radius:.6rem}
+.app-main .table thead th{font-size:.85rem;color:var(--bs-secondary-color);background:transparent;border-bottom-width:1px}
+.app-main .table>:not(caption)>*>*{padding:.7rem .9rem;vertical-align:middle}
+.app-main .progress{height:.6rem;border-radius:1rem}
+.app-content-header{padding-top:1.25rem}
+.app-content-header h3{font-weight:700;color:var(--bs-emphasis-color)}
+
+/* Dashboard */
+.nx-hero{background:var(--nx-surface);border:1px solid var(--nx-line);border-radius:1rem;padding:1.5rem 1.75rem;margin-bottom:1.25rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+.nx-hero h1{font-size:1.5rem;font-weight:700;margin:0 0 .25rem;overflow-wrap:anywhere}
+.nx-hero p{margin:0;color:var(--nx-muted)}
+.nx-hero .btn{background:var(--nx-primary);color:#fff;font-weight:600;border:0}
+.nx-stat{display:flex;gap:1rem;align-items:center;padding:1.15rem 1.25rem;text-decoration:none;color:inherit;height:100%}
+.nx-stat:hover,.nx-stat:focus-visible{border-color:var(--nx-primary)}
+.nx-stat>i{width:3rem;height:3rem;border-radius:.8rem;display:grid;place-items:center;font-size:1.35rem;background:var(--nx-lift);color:var(--nx-primary)}
+.nx-stat strong{display:block;font-size:1.6rem;line-height:1.15}
+.nx-stat span{color:var(--bs-secondary-color);font-size:.875rem}
+.row>:nth-child(2) .nx-stat>i{color:var(--nx-link)}
+.nx-news a{display:flex;justify-content:space-between;gap:1rem;text-decoration:none}
+@media (max-width:575.98px){.nx-hero{padding:1.25rem}.nx-news a{flex-direction:column;gap:.15rem}}
+@media print{.nx-hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* Bento grid (About dan Dashboard); satu kolom di layar sempit */
+.nx-bento{display:grid;gap:1rem;margin-bottom:1.25rem;grid-template-columns:repeat(6,minmax(0,1fr))}
+.nx-bento>.card{margin:0;min-width:0}
+.nx-about{grid-template-areas:"name name name name contact contact" "head head head head contact contact" "about about about about edu edu" "about about about about skills skills" "exp exp exp exp exp exp"}
+.nx-about>.t-name{grid-area:name;background:var(--nx-sidebar)}
+.nx-about>[data-field=headline]{grid-area:head}
+.nx-about>[data-field=about]{grid-area:about}
+.nx-about>[data-field=education]{grid-area:edu}
+.nx-about>[data-field=skills]{grid-area:skills}
+.nx-about>[data-field=experience]{grid-area:exp}
+.nx-about>.t-contact{grid-area:contact;overflow-wrap:anywhere}
+.nx-admin{grid-template-areas:"total total chart chart chart chart" "wait wait chart chart chart chart" "active active active comp comp comp"}
+.nx-admin>a:nth-of-type(1){grid-area:total}
+.nx-admin>a:nth-of-type(2){grid-area:wait}
+.nx-admin>a:nth-of-type(3){grid-area:active}
+.nx-admin>a:nth-of-type(4){grid-area:comp}
+.nx-admin>a:nth-of-type(2)>i{color:var(--nx-link)}
+.nx-admin>.t-chart{grid-area:chart}
+.nx-member{grid-template-areas:"news news news news member member" "news news news news done done"}
+.nx-member>.t-news{grid-area:news}
+.nx-member>.t-member{grid-area:member}
+.nx-member>.t-done{grid-area:done}
+@media (max-width:991.98px){.nx-bento{grid-template-columns:minmax(0,1fr);grid-template-areas:none}.nx-bento>*{grid-area:auto!important}}
+
+/* Logo dan nama rata kiri di sidebar */
+.app-sidebar .sidebar-brand{justify-content:flex-start}
+.app-sidebar .brand-link{justify-content:flex-start;gap:.65rem;width:100%;margin:0;padding-inline:1rem}
+.app-sidebar .brand-link .brand-text{margin:0}
+.nx-logo{flex:none}
